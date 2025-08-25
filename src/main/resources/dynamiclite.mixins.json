@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.dynamiclite.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dynamiclite.refmap.json",
+  "mixins": [],
+  "client": [
+    "ClientWorldMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

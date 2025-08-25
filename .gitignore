@@ -1,0 +1,40 @@
+# Build files
+/build/
+/.gradle/
+/gradle/
+gradlew
+gradlew.bat
+gradle.properties
+
+# IDE files
+/.idea/
+*.iml
+*.iws
+*.ipr
+/.vscode/
+
+# Runtime files
+/run/
+
+# Release files
+/release/
+
+# Test files
+test.sh
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
+
+# Fabric development
+.fabric/
+remapped-*

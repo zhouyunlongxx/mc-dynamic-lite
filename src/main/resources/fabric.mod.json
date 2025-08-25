@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "dynamiclite",
+  "version": "${version}",
+  "name": "Dynamic Lite",
+  "description": "A lightweight dynamic lighting mod for Minecraft",
+  "authors": [
+    "DynamicLite Team"
+  ],
+  "contact": {
+    "homepage": "https://github.com/dynamiclite/dynamiclite",
+    "sources": "https://github.com/dynamiclite/dynamiclite"
+  },
+  "license": "MIT",
+  "icon": "assets/dynamiclite/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.dynamiclite.DynamicLite"
+    ],
+    "client": [
+      "com.dynamiclite.client.DynamicLiteClient"
+    ]
+  },
+  "mixins": [
+    "dynamiclite.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
